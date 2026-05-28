@@ -1,0 +1,6 @@
+{
+  "name": "Lagos Girly Fashion Store",
+  "description": "Lagos Girly Fashion Store is a highly-polished premium fashion brand providing luxury clothing, bags, and accessories designed for confident women and stylish kids.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
